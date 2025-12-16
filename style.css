@@ -1,0 +1,13 @@
+body {
+background-color: rgb(144, 192, 235);
+background-image:url(Tamba.jpg) ;
+
+table{
+    text-align: center;
+    align: auto;
+}
+a{
+    text-decoration: none;
+    color: bisque;
+    font-size: 25px;
+}
